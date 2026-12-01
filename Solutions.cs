@@ -1,8 +1,13 @@
+using AdventOfCode2026.Days;
+
 namespace AdventOfCode2026;
 
 internal static class Solutions
 {
-    public static IReadOnlyDictionary<int, Puzzle> ByDay { get; } = new Dictionary<int, Puzzle>();
+    public static IReadOnlyDictionary<int, Puzzle> ByDay { get; } = new Dictionary<int, Puzzle>
+    {
+        [1] = new(Day01.Part1, Day01.Part2)
+    };
 }
 
 internal sealed record Puzzle(Func<string, string> Part1, Func<string, string>? Part2 = null);
