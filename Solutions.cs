@@ -6,7 +6,8 @@ internal static class Solutions
 {
     public static IReadOnlyDictionary<int, Puzzle> ByDay { get; } = new Dictionary<int, Puzzle>
     {
-        [1] = new(Day01.Part1, Day01.Part2)
+        [1] = new(Day01.Part1, Day01.Part2),
+        [2] = new(Day02.Part1, Day02.Part2)
     };
 }
 
