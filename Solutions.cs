@@ -16,7 +16,8 @@ internal static class Solutions
         [8] = new(Day08.Part1, Day08.Part2),
         [9] = new(Day09.Part1, Day09.Part2),
         [10] = new(Day10.Part1, Day10.Part2),
-        [11] = new(Day11.Part1, Day11.Part2)
+        [11] = new(Day11.Part1, Day11.Part2),
+        [12] = new(Day12.Part1)
     };
 }
 

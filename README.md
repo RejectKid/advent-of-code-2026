@@ -1,6 +1,6 @@
 # Advent of Code 2026
 
-C# solutions for [Advent of Code 2026](https://adventofcode.com/2026), targeting .NET 11. Daily solutions are added as puzzles become available.
+C# solutions for all 12 days of [Advent of Code 2026](https://adventofcode.com/2026), targeting .NET 11. Day 12 Part 2 is completed on the event site by delivering the supplies after earning the first 23 stars.
 
 ## Run a solution
 
